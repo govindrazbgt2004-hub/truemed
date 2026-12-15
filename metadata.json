@@ -1,0 +1,6 @@
+{
+  "name": "TrueMed",
+  "description": "Advanced Database Management System (ADBMS) powered medicine ordering platform featuring distributed sharding, 2-phase commit transactions, concurrency control, and smart generic medicine substitution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
